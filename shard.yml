@@ -1,0 +1,10 @@
+name: ara4545
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Party Games Planner — Local party games planner with goals, tasks, deadlines and on-device reminders (ARA 4545, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4545:
+    main: src/main.cr
